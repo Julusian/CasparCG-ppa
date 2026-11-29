@@ -1,3 +1,9 @@
+casparcg-cef (150.0.25~g326fdac-noble1) noble; urgency=medium
+
+  * Update to CEF 150.0.25+g326fdac+chromium-150.0.7871.290
+
+ -- Julian Waller <me@julusian.co.uk>  Sun, 29 Nov 2026 05:25:37 +0000
+
 casparcg-cef (150.0.24~g62e98ba-noble1) noble; urgency=medium
 
   * Update to CEF 150.0.24+g62e98ba+chromium-150.0.7871.289
